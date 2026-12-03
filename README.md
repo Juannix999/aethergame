@@ -25,5 +25,6 @@
 
 ## 🎮 Imágenes
 
+
 <img width="500" height="600" alt="69426620-4fef-4cb9-a950-3cbbc20f3fed" src="https://github.com/user-attachments/assets/f736e593-64e7-47d3-8759-d13d500107b1" />
 <img width="500" height="600" alt="1b7ca14b-0294-4877-92a5-494bbe334aa5" src="https://github.com/user-attachments/assets/61a5266b-f6dc-4e3e-9f6d-56fd4a642afd" />
