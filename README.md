@@ -23,5 +23,5 @@
 * **Runtime Móvil:** Capacitor (Android SDK 24 - 34)
 * **DevOps:** GitHub Actions (CI/CD para Android APK)
 
-<img width="748" height="1601" alt="69426620-4fef-4cb9-a950-3cbbc20f3fed" src="https://github.com/user-attachments/assets/f736e593-64e7-47d3-8759-d13d500107b1" />
+<img width="500" height="500" alt="69426620-4fef-4cb9-a950-3cbbc20f3fed" src="https://github.com/user-attachments/assets/f736e593-64e7-47d3-8759-d13d500107b1" />
 <img width="746" height="1598" alt="1b7ca14b-0294-4877-92a5-494bbe334aa5" src="https://github.com/user-attachments/assets/61a5266b-f6dc-4e3e-9f6d-56fd4a642afd" />
