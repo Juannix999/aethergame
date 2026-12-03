@@ -80,36 +80,18 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
         </div>
       </div>
 
-      {/* Hero Centerpiece: Bespoke SVG Title Lockup with 30-40% Negative Space */}
+      {/* Hero Centerpiece: Title Typography & Main CTA */}
       <div className="flex flex-col items-center justify-center my-auto max-w-xl mx-auto text-center px-2">
-        {/* Custom Inline SVG Title Lockup */}
         <div className="relative mb-2">
-          <svg className="w-full max-w-[340px] sm:max-w-[420px] h-auto drop-shadow-[0_0_35px_rgba(6,182,212,0.5)]" viewBox="0 0 420 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stopColor="#38bdf8" />
-                <stop offset="50%" stopColor="#ffffff" />
-                <stop offset="100%" stopColor="#06b6d4" />
-              </linearGradient>
-              <linearGradient id="subGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stopColor="#fbbf24" />
-                <stop offset="100%" stopColor="#f59e0b" />
-              </linearGradient>
-            </defs>
-            {/* Wing insignia background */}
-            <path d="M 30 50 L 100 20 L 150 45 L 80 55 Z" fill="#0284c7" opacity="0.4" />
-            <path d="M 390 50 L 320 20 L 270 45 L 340 55 Z" fill="#0284c7" opacity="0.4" />
-            {/* Main title text */}
-            <text x="210" y="52" textAnchor="middle" fill="url(#titleGrad)" fontFamily="'Space Grotesk', sans-serif" fontWeight="800" fontSize="38" letterSpacing="4">
-              AETHER STRIKE
-            </text>
-            <text x="210" y="78" textAnchor="middle" fill="url(#subGrad)" fontFamily="'JetBrains Mono', monospace" fontWeight="700" fontSize="13" letterSpacing="8">
-              COMBATE AÉREO
-            </text>
-          </svg>
+          <h1 className="font-heading font-black text-4xl sm:text-6xl tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-sky-200 to-cyan-400 drop-shadow-[0_0_24px_rgba(6,182,212,0.5)]">
+            AETHER
+          </h1>
+          <div className="font-heading font-bold text-lg sm:text-2xl tracking-[0.4em] text-amber-400 -mt-1 sm:-mt-2 drop-shadow-[0_0_12px_rgba(245,158,11,0.5)]">
+            STRIKE
+          </div>
         </div>
 
-        <p className="text-xs sm:text-sm text-slate-400 font-medium tracking-wide max-w-sm mb-5 text-balance">
+        <p className="text-xs sm:text-sm text-slate-400 font-medium tracking-wide max-w-sm mb-6 text-balance">
           Combate aéreo táctico arcade. Pilota cazas de combate de última generación, esquiva fuego antiaéreo y derriba escuadrones enemigos y fortalezas aéreas.
         </p>
 
